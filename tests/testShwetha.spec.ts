@@ -1,0 +1,1 @@
+console.log('we are learning workflow CI with github')
